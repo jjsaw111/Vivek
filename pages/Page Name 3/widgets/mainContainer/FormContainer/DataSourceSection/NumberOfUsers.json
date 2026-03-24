@@ -1,0 +1,59 @@
+{
+  "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 21,
+  "boxShadow": "none",
+  "defaultOptionValue": "Select Option",
+  "dynamicBindingPathList": [
+    {
+      "key": "accentColor"
+    },
+    {
+      "key": "borderRadius"
+    }
+  ],
+  "dynamicHeight": "FIXED",
+  "dynamicPropertyPathList": [
+    {
+      "key": "sourceData"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "isDisabled": false,
+  "isFilterable": true,
+  "isLoading": false,
+  "isRequired": false,
+  "isVisible": true,
+  "key": "fw9mvf4tdd",
+  "labelAlignment": "left",
+  "labelPosition": "Top",
+  "labelText": "Number of Users",
+  "labelTextSize": "0.875rem",
+  "labelWidth": 5,
+  "leftColumn": 0,
+  "maxDynamicHeight": 9000,
+  "minDynamicHeight": 4,
+  "minWidth": 450,
+  "mobileBottomRow": 7,
+  "mobileLeftColumn": 21,
+  "mobileRightColumn": 41,
+  "mobileTopRow": 0,
+  "needsErrorInfo": false,
+  "optionLabel": "name",
+  "optionValue": "value",
+  "parentColumnSpace": 11.375,
+  "parentId": "4wg8w2cbmy",
+  "parentRowSpace": 10,
+  "placeholderText": "Select option",
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 30,
+  "serverSideFiltering": false,
+  "sourceData": "[\n    {\n    \"name\": \"0 - 50\",\n    \"value\": \"0 - 50\"\n  },\n\t{\n    \"name\": \"50 - 100\",\n    \"value\": \"50 - 100\"\n  },\n  {\n    \"name\": \"100 - 500\",\n    \"value\": \"100 - 500\"\n  },\n  {\n    \"name\": \"500 - 1000\",\n    \"value\": \"500 - 1000\"\n  },\n\t  {\n    \"name\": \"1000 - 7000\",\n    \"value\": \"1000 - 7000\"\n  }\n]",
+  "topRow": 14,
+  "type": "SELECT_WIDGET",
+  "version": 1,
+  "widgetId": "vq9x8m3ufa",
+  "widgetName": "NumberOfUsers"
+}
